@@ -1,3 +1,27 @@
+Behzad Ghabaei <br>
+CS 85 PHP <br>
+Module 7A Hello Route Assignment <br>
+Instructor Seno <br>
+7/13/2026 <br>
+
+# Module 7a: Hello Route Assignment
+
+### What is Laravel and why is it useful for developers?
+Laravel is an open-source powerful PHP web framework designed to make building web applications simpler, faster, elegantly, with clean syntax for building modern web apps, and more secure. It provides built-in tools for common tasks like routing, authentication, and database management and migrations out of the box. This allows developers to speed up development, and focus on writing application logic instead of reinventing basic infrastructure code.
+
+### What does the /greet/{name} route do?
+The `/greet/{name}` route is a dynamic web route that accepts a user-defined parameter called `{name}` directly from the URL. When accessed, it processes the input string, capitalizes its first letter using the `ucfirst()` PHP function, and returns a personalized greeting back to the browser.
+
+### Why is it important to use Git and GitHub in software projects?
+Git provides local version control, allowing developers to track code changes, revert to previous versions, and experiment safely using branches. GitHub acts as a cloud-based hosting service for those Git repositories, enabling seamless team collaboration, secure backups, and project portfolio sharing, they prevent data loss and streamline the deployment process.
+
+
+
+
+
+
+
+<br>
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
