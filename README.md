@@ -7,7 +7,7 @@ Instructor Seno <br>
 # Module 7a: Hello Route Assignment
 
 ### What is Laravel and why is it useful for developers?
-Laravel is an open-source powerful PHP web framework designed to make building web applications simpler, faster, elegantly, with clean syntax for building modern web apps, and more secure. It provides built-in tools for common tasks like routing, authentication, and database management and migrations out of the box. This allows developers to speed up development, and focus on writing application logic instead of reinventing basic infrastructure code.
+Laravel is an open-source powerful PHP web framework designed to make building web applications simpler, faster, elegantly, with clean syntax for building modern web apps, and more secure. It provides built-in tools for common tasks like routing, authentication, and database management and migrations out of the box, meaning that the essentials are already built and ready to use. This allows developers to speed up development, and focus on writing application logic instead of reinventing basic infrastructure code.
 
 ### What does the /greet/{name} route do?
 The `/greet/{name}` route is a dynamic web route that accepts a user-defined parameter called `{name}` directly from the URL. When accessed, it processes the input string, capitalizes its first letter using the `ucfirst()` PHP function, and returns a personalized greeting back to the browser.
